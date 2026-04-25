@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { font-family: 'Segoe UI', sans-serif; padding: 15px; background: #f7f7f7; }
+    h2 { color: #ff385c; font-size: 18px; }
+    button { 
+      width: 100%; padding: 12px; background: #ff385c; color: white; 
+      border: none; border-radius: 8px; cursor: pointer; font-weight: bold;
+    }
+    button:hover { background: #d70466; }
+    #result { 
+      margin-top: 15px; padding: 10px; background: white; 
+      border-radius: 8px; border: 1px solid #ddd; min-height: 100px;
+      font-size: 14px; white-space: pre-wrap;
+    }
+  </style>
+</head>
+<body>
+  <h2>Review Sidekick 🤖</h2>
+  <p>1. Open Travel Site room reviews.<br>2. <b>Highlight</b> the text with your mouse.<br>3. Click below:</p>
+  <button id="analyzeBtn">Analyze Highlighted Text</button>
+  <div id="result">The summary will appear here...</div>
+  <script src="sidepanel.js"></script>
+</body>
+</html>
