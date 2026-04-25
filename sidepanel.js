@@ -1,4 +1,4 @@
-const GROQ_KEY = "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";
+const GROQ_KEY = "YOUR_GROQ_API_KEY";
 
 document.getElementById('analyzeBtn').addEventListener('click', async () => {
   const resultDiv = document.getElementById('result');
